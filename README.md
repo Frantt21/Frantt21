@@ -1,5 +1,5 @@
 <div data-importer="image" align="center">
-  <img data-importer="image" height="230" src="[https://pbs.twimg.com/profile_banners/2039165364509016065/1786875297/1500x500](https://i.pinimg.com/736x/b7/22/d4/b722d433ba32b9a1a9c3df920d4e6f7c.jpg)"  />
+  <img data-importer="image" height="230" src="https://pbs.twimg.com/profile_banners/2039165364509016065/1786875297/1500x500"  />
 </div>
 
 ###
@@ -51,6 +51,8 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" height="40" alt="go logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="40" alt="rust logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/electron/electron-original.svg" height="40" alt="electron logo"  />
   <img width="12" />
